@@ -6,7 +6,9 @@ A fast shooter in which everything is made of clay: the town, the guns, the clou
 
 ## [Download Clay.zip](https://github.com/Imgonnaglitchyou/clay-playtest/releases/latest/download/Clay.zip)
 
-This link always gives you the newest version.
+This link always gives you the newest version. It is 2 GB, for everything is sculpted.
+
+![A knock-out](knockout.gif)
 
 ## How to start
 
@@ -27,6 +29,10 @@ Windows 10 or 11 (64 bit), a graphics card with DirectX 12 and Shader Model 6.6 
 Choose **Tell Archer** in the main menu or after a match. Five questions, one line of your own if you like, and a text file lands on your desktop. Drag it into your chat with Archer. The game sends nothing by itself.
 
 ![The town](town.jpg)
+
+## A newer version
+
+The same link. Delete the old **Clay** folder and unpack the new one: your settings and your career stay, they are kept elsewhere.
 
 ## Getting rid of it
 
