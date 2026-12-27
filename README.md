@@ -22,7 +22,7 @@ If Windows says that *Smart App Control* has blocked it, there is no "Run anyway
 
 ## What your PC needs
 
-Windows 10 or 11 (64 bit), a graphics card with DirectX 12 and Shader Model 6.6 (about NVIDIA GTX 10 series, AMD RX 5000 or newer), 16 GB of memory to be comfortable, 5 GB of free disk. It was made on an RTX 3050 and has hardly been tried anywhere else: that is one of the things we want to find out.
+Windows 10 or 11 (64 bit), a graphics card with DirectX 12 and Shader Model 6.6 (about NVIDIA GTX 10 series, AMD RX 5000 or newer), 16 GB of memory to be comfortable, 5 GB of free disk. It was made on a PC with an RTX 3050 and has not been tried on any other yet: yours is one of the things we want to find out about.
 
 ## Tell us how it was
 
