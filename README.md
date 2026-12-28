@@ -30,7 +30,9 @@ Choose **Tell Archer** in the main menu or after a match. Five questions, one li
 
 ## Miss, and the town pays for it
 
-Everything but the ground can be destroyed, houses too, and you can see by what: a rocket above, the microwave below.
+Everything but the ground can be destroyed, houses too, and you can see by what: a rocket leaves a hole and a crater, fire burns and leaves coal, the microwave melts. Walk in through the hole, go up the stairs, shoot out of the window.
+
+![A house, a rocket, and what is in it](house.gif)
 
 ![A house after a rocket and after the microwave](town.jpg)
 
