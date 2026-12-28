@@ -8,7 +8,7 @@ A fast shooter in which everything is made of clay: the town, the guns, the clou
 
 This link always gives you the newest version. It is 2 GB, for everything is sculpted.
 
-![A knock-out](knockout.jpg)
+![Knock-outs](knockout.gif)
 
 ## How to start
 
