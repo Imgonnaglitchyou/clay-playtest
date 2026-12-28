@@ -28,7 +28,11 @@ Windows 10 or 11 (64 bit), a graphics card with DirectX 12 and Shader Model 6.6 
 
 Choose **Tell Archer** in the main menu or after a match. Five questions, one line of your own if you like, and a text file lands on your desktop. Drag it into your chat with Archer. The game sends nothing by itself.
 
-![What is left of the town after a match](town.jpg)
+## Miss, and the town pays for it
+
+Everything but the ground can be destroyed, houses too, and you can see by what: a rocket above, the microwave below.
+
+![A house after a rocket and after the microwave](town.jpg)
 
 ## A newer version
 
